@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Phone, Mail, MapPin, Send, Instagram } from "lucide-react";
 import emailjs from "emailjs-com";
+import { toast } from "react-toastify";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -31,8 +32,8 @@ export default function ContactSection() {
 
       .then(
         (result) => {
-          console.log(result);
-          alert("Message sent successfully!");
+          console.log(result);  
+          toast.success("Request sent successfully! ✅");
           setLoading(false);
           setFormData({
             name: "",
@@ -42,7 +43,7 @@ export default function ContactSection() {
           });
         },
         (error) => {
-          alert("Failed to send message. Please try again.");
+          toast.error("Failed to send request. Please try again ❌");
           setLoading(false);
           console.error(error);
         }

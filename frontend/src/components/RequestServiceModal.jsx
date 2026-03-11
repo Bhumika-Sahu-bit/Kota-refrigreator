@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { X, Send, MessageSquare } from "lucide-react";
 import emailjs from "emailjs-com";
+import { toast } from "react-toastify";
 
 export default function RequestServiceModal({ isOpen, onClose, defaultService }) {
   const [formData, setFormData] = useState({
@@ -45,7 +46,7 @@ export default function RequestServiceModal({ isOpen, onClose, defaultService })
       .then(
         (result) => {
           console.log(result);
-          alert("✅ Request sent successfully!");
+          toast.success("Request sent successfully! ✅");
           setLoading(false);
           setFormData({
             name: "",
@@ -59,7 +60,7 @@ export default function RequestServiceModal({ isOpen, onClose, defaultService })
         },
         (error) => {
           console.error(error);
-          alert("❌ Failed to send request. Please try again.");
+          toast.error("Failed to send request. Please try again ❌");
           setLoading(false);
         }
       );
