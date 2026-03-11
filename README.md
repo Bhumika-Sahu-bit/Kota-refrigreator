@@ -24,11 +24,8 @@ This website was developed as a freelancing project for Kota Refrigeration to he
 
 🛠️ Tech Stack
 
-HTML5 – Website structure
-
-CSS3 – Styling and responsive layout
-
-JavaScript – Interactive elements
+React for frontend,
+Tailwind css for styling and responsiveness 
 
 📸 Screenshots
 
