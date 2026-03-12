@@ -6,7 +6,7 @@ This project focuses on clean UI design, responsive layout, and simple navigatio
 
 💼 Freelancing Project
 
-This website was developed as a freelancing project for Kota Refrigeration to help the business establish a professional online presence and allow customers to easily learn about their refrigeration services and contact them online.
+This website was developed as a freelancing project for Kota Refrigeration to help the business establish a professional online presence and allow customers to easily learn about their refrigeration services and contact them online.This is a freelancing website
 
 ✨ Features
 
